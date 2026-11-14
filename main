@@ -279,6 +279,86 @@ http://213.22.120.161:4000/play/a032
 #EXTINF:0 group-title="Deportes 6",Sport TV 7 HD
 http://213.22.120.161:4000/play/a02c
 
+
+#EXTINF:-1 xui-id="396938" tvg-id="" tvg-name="DSports 2 HD" tvg-logo="https://i.ibb.co/VWZJFDff/DIRECTVSOK.jpg" group-title="⚽ DEPORTES",DSports 2 HD
+http://45.188.229.33:8000/play/a1ix/index.m3u8
+#EXTINF:-1 xui-id="396938" tvg-id="" tvg-name="ESPN" tvg-logo="https://i.ibb.co/jkvzDvd/espn.jpg" group-title="⚽ DEPORTES",ESPN
+http://45.188.229.33:8000/play/a1jj/index.m3u8
+#EXTINF:-1 xui-id="396938" tvg-id="" tvg-name="ESPN" tvg-logo="https://i.ibb.co/jkvzDvd/espn.jpg" group-title="⚽ DEPORTES",ESPN
+http://45.188.229.33:8000/play/a1jz/index.m3u8
+#EXTINF:-1 xui-id="396938" tvg-id="" tvg-name="ESPN" tvg-logo="https://i.ibb.co/jkvzDvd/espn.jpg" group-title="⚽ DEPORTES",ESPN
+http://45.188.229.33:8000/play/a1ac/index.m3u8
+#EXTINF:-1 xui-id="396938" tvg-id="" tvg-name="ESPN" tvg-logo="https://i.ibb.co/jkvzDvd/espn.jpg" group-title="⚽ DEPORTES",ESPN
+http://45.188.229.33:8000/play/a18s/index.m3u8
+#EXTINF:-1 xui-id="396938" tvg-id="" tvg-name="ESPN" tvg-logo="https://i.ibb.co/jkvzDvd/espn.jpg" group-title="⚽ DEPORTES",ESPN
+http://45.188.229.33:8000/play/a0vp/index.m3u8
+#EXTINF:-1 xui-id="396938" tvg-id="" tvg-name="ESPN 2" tvg-logo="https://i.ibb.co/svYyf7RG/ESPN2OK.jpg" group-title="⚽ DEPORTES",ESPN 2
+http://45.188.229.33:8000/play/a1ke/index.m3u8
+#EXTINF:-1 xui-id="396938" tvg-id="" tvg-name="ESPN 2" tvg-logo="https://i.ibb.co/svYyf7RG/ESPN2OK.jpg" group-title="⚽ DEPORTES",ESPN 2
+http://45.188.229.33:8000/play/a1ko/index.m3u8
+#EXTINF:-1 xui-id="396938" tvg-id="" tvg-name="ESPN 2" tvg-logo="https://i.ibb.co/svYyf7RG/ESPN2OK.jpg" group-title="⚽ DEPORTES",ESPN 2
+http://45.188.229.33:8000/play/a1ab/index.m3u8
+#EXTINF:-1 xui-id="396938" tvg-id="" tvg-name="ESPN 2" tvg-logo="https://i.ibb.co/svYyf7RG/ESPN2OK.jpg" group-title="⚽ DEPORTES",ESPN 2
+http://45.188.229.33:8000/play/a18r/index.m3u8
+#EXTINF:-1 xui-id="396938" tvg-id="" tvg-name="ESPN 2 HD" tvg-logo="https://i.ibb.co/svYyf7RG/ESPN2OK.jpg" group-title="⚽ DEPORTES",ESPN 2 HD
+http://45.188.229.33:8000/play/a1jq/index.m3u8
+#EXTINF:-1 xui-id="396938" tvg-id="" tvg-name="ESPN 2 HD" tvg-logo="https://i.ibb.co/svYyf7RG/ESPN2OK.jpg" group-title="⚽ DEPORTES",ESPN 2 HD
+http://45.188.229.33:8000/play/a138/index.m3u8
+#EXTINF:-1 xui-id="396938" tvg-id="" tvg-name="ESPN 2 HD" tvg-logo="https://i.ibb.co/svYyf7RG/ESPN2OK.jpg" group-title="⚽ DEPORTES",ESPN 2 HD
+http://45.188.229.33:8000/play/a1ay/index.m3u8
+#EXTINF:-1 xui-id="396938" tvg-id="" tvg-name="ESPN 3" tvg-logo="https://i.ibb.co/16yzxVR/espn3.jpg" group-title="⚽ DEPORTES",ESPN 3
+http://45.188.229.33:8000/play/a1ad/index.m3u8
+#EXTINF:-1 xui-id="396938" tvg-id="" tvg-name="ESPN 3" tvg-logo="https://i.ibb.co/16yzxVR/espn3.jpg" group-title="⚽ DEPORTES",ESPN 3
+http://45.188.229.33:8000/play/a0wf/index.m3u8
+#EXTINF:-1 xui-id="396938" tvg-id="" tvg-name="ESPN 3 HD" tvg-logo="https://i.ibb.co/16yzxVR/espn3.jpg" group-title="⚽ DEPORTES",ESPN 3 HD
+http://45.188.229.33:8000/play/a12v/index.m3u8
+#EXTINF:-1 xui-id="396938" tvg-id="" tvg-name="ESPN 3 HD" tvg-logo="https://i.ibb.co/16yzxVR/espn3.jpg" group-title="⚽ DEPORTES",ESPN 3 HD
+http://45.188.229.33:8000/play/a1b0/index.m3u8
+#EXTINF:-1 xui-id="396938" tvg-id="" tvg-name="ESPN 4 HD" tvg-logo="https://i.ibb.co/SJ4L8Sb/ESPN4OK.jpg" group-title="⚽ DEPORTES",ESPN 4 HD
+http://45.188.229.33:8000/play/a10g/index.m3u8
+#EXTINF:-1 xui-id="396938" tvg-id="" tvg-name="ESPN 4 HD" tvg-logo="https://i.ibb.co/SJ4L8Sb/ESPN4OK.jpg" group-title="⚽ DEPORTES",ESPN 4 HD
+http://45.188.229.33:8000/play/a1dg/index.m3u8
+#EXTINF:-1 xui-id="396938" tvg-id="" tvg-name="ESPN 5" tvg-logo="https://i.ibb.co/djK19K6/ESPN5OK.jpg" group-title="⚽ DEPORTES",ESPN 5
+http://45.188.229.33:8000/play/a1kz/index.m3u8
+#EXTINF:-1 xui-id="396938" tvg-id="" tvg-name="ESPN 5" tvg-logo="https://i.ibb.co/djK19K6/ESPN5OK.jpg" group-title="⚽ DEPORTES",ESPN 5
+http://45.188.229.33:8000/play/a1k9/index.m3u8
+#EXTINF:-1 xui-id="396938" tvg-id="" tvg-name="ESPN 5" tvg-logo="https://i.ibb.co/djK19K6/ESPN5OK.jpg" group-title="⚽ DEPORTES",ESPN 5
+http://45.188.229.33:8000/play/a1jy/index.m3u8
+#EXTINF:-1 xui-id="396938" tvg-id="" tvg-name="ESPN 5 HD" tvg-logo="https://i.ibb.co/djK19K6/ESPN5OK.jpg" group-title="⚽ DEPORTES",ESPN 5 HD
+http://45.188.229.33:8000/play/a12n/index.m3u8
+#EXTINF:-1 xui-id="396938" tvg-id="" tvg-name="ESPN 6" tvg-logo="https://i.ibb.co/hgPPXRH/ESPN6OK.jpg" group-title="⚽ DEPORTES",ESPN 6
+http://45.188.229.33:8000/play/a191/index.m3u8
+#EXTINF:-1 xui-id="396938" tvg-id="" tvg-name="ESPN 6 HD" tvg-logo="https://i.ibb.co/hgPPXRH/ESPN6OK.jpg" group-title="⚽ DEPORTES",ESPN 6 HD
+http://45.188.229.33:8000/play/a12h/index.m3u8
+#EXTINF:-1 xui-id="396938" tvg-id="" tvg-name="ESPN 7" tvg-logo="https://i.ibb.co/Xfn9VHS5/ESPN7OK.jpg" group-title="⚽ DEPORTES",ESPN 7
+http://45.188.229.33:8000/play/a1ey/index.m3u8
+#EXTINF:-1 xui-id="396938" tvg-id="" tvg-name="ESPN 7" tvg-logo="https://i.ibb.co/Xfn9VHS5/ESPN7OK.jpg" group-title="⚽ DEPORTES",ESPN 7
+http://45.188.229.33:8000/play/a190/index.m3u8
+#EXTINF:-1 xui-id="396938" tvg-id="" tvg-name="ESPN 7 HD" tvg-logo="https://i.ibb.co/Xfn9VHS5/ESPN7OK.jpg" group-title="⚽ DEPORTES",ESPN 7 HD
+http://45.188.229.33:8000/play/a1j0/index.m3u8
+#EXTINF:-1 xui-id="396938" tvg-id="" tvg-name="ESPN HD" tvg-logo="https://i.ibb.co/jkvzDvd/espn.jpg" group-title="⚽ DEPORTES",ESPN HD
+http://45.188.229.33:8000/play/a13h/index.m3u8
+#EXTINF:-1 xui-id="396938" tvg-id="" tvg-name="ESPN HD" tvg-logo="https://i.ibb.co/jkvzDvd/espn.jpg" group-title="⚽ DEPORTES",ESPN HD
+http://45.188.229.33:8000/play/a1az/index.m3u8
+#EXTINF:-1 xui-id="396938" tvg-id="" tvg-name="ESPN Premium" tvg-logo="https://i.ibb.co/pvJ1kRt2/ESPMPREM.jpg" group-title="⚽ DEPORTES",ESPN Premium
+http://45.188.229.33:8000/play/a1l4/index.m3u8
+#EXTINF:-1 xui-id="396938" tvg-id="" tvg-name="ESPN Premium" tvg-logo="https://i.ibb.co/pvJ1kRt2/ESPMPREM.jpg" group-title="⚽ DEPORTES",ESPN Premium
+http://45.188.229.33:8000/play/a0tv/index.m3u8
+#EXTINF:-1 xui-id="396938" tvg-id="" tvg-name="ESPN Premium HD" tvg-logo="https://i.ibb.co/pvJ1kRt2/ESPMPREM.jpg" group-title="⚽ DEPORTES",ESPN Premium HD
+http://45.188.229.33:8000/play/a13l/index.m3u8
+#EXTINF:-1 xui-id="396938" tvg-id="" tvg-name="ESPN Premium HD" tvg-logo="https://i.ibb.co/pvJ1kRt2/ESPMPREM.jpg" group-title="⚽ DEPORTES",ESPN Premium HD
+http://45.188.229.33:8000/play/a1di/index.m3u8
+#EXTINF:-1 xui-id="396938" tvg-id="" tvg-name="Movistar Deportes" tvg-logo="https://i.ibb.co/1rCFmcM/movisdepok.jpg" group-title="⚽ DEPORTES",Movistar Deportes
+http://45.188.229.33:8000/play/a1f3/index.m3u8
+#EXTINF:-1 xui-id="396938" tvg-id="" tvg-name="TNT SPORTS" tvg-logo="https://i.ibb.co/Q3P8TMsB/tnt-sports.jpg" group-title="⚽ DEPORTES",TNT SPORTS
+http://45.188.229.33:8000/play/a129/index.m3u8
+#EXTINF:-1 xui-id="396938" tvg-id="" tvg-name="TNT Sports" tvg-logo="https://i.ibb.co/Q3P8TMsB/tnt-sports.jpg" group-title="⚽ DEPORTES",TNT Sports
+http://45.188.229.33:8000/play/a1k1/index.m3u8
+#EXTINF:-1 xui-id="396938" tvg-id="" tvg-name="TNT Sports Premium" tvg-logo="https://i.ibb.co/Q3P8TMsB/tnt-sports.jpg" group-title="⚽ DEPORTES",TNT Sports Premium
+http://45.188.229.33:8000/play/a0tu/index.m3u8
+#EXTINF:-1 xui-id="396938" tvg-id="" tvg-name="TNT Sports Premiun HD" tvg-logo="https://i.ibb.co/Q3P8TMsB/tnt-sports.jpg" group-title="⚽ DEPORTES",TNT Sports Premiun HD
+http://45.188.229.33:8000/play/a137/index.m3u8
+
 #EXTINF:-1 group-title="Deportes 2",FOX SPORTS 3 HD
 http://168.228.44.241:9997/play/a01f/index.m3u8
 #EXTINF:-1 group-title="Deportes 2",ESPN Premium HD
