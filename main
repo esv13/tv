@@ -39,10 +39,8 @@ https://acceso.radiosportstv.online:3259/live/retroxtvlive.m3u8
 https://alba-cl-lared-lared.stream.mediatiquestream.com/index.m3u8?PlaylistM3UCL
 
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/S7VRbVhk/In-Shot-20260803-114119113.png" group-title="EVENTOS ( Pay Per View ) ", HUANHUATV FULLHD
-http://hplaycl.vip:8080/sergioleandro561/3KXzCHgWD74p/259695
-#EXTINF:-1 tvg-logo="https://i.ibb.co/S7VRbVhk/In-Shot-20260803-114119113.png" group-title="EVENTOS ( Pay Per View ) ", HUANHUATV HD
-https://streamfour.cloudhostservers.com:3545/live/v2k8oo175live.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/S7VRbVhk/In-Shot-20260803-114119113.png" group-title="EVENTOS ( Pay Per View ) ", HUANHUATV 
+http://hplaycl.vip:8080/sergioleandro561/anQWtkLVBq/498936
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/N0jZjW5W/In-Shot-20260821-084326934.png" group-title="EVENTOS ( Pay Per View ) ", EVENTOS TICKET (Señal Directa) HD
 http://192.168.1.120/ts/1_0
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/N0jZjW5W/In-Shot-20260821-084326934.png" group-title="EVENTOS ( Pay Per View ) ", EVENTOS TICKET (Señal Directa) SD
@@ -52,11 +50,11 @@ http://tickcl.ddns.net:8080/ts/1_0
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/N0jZjW5W/In-Shot-20260821-084326934.png" group-title="EVENTOS ( Pay Per View ) ", EVENTOS TICKET SD
 http://tickcl.ddns.net:8080/ts/1_1
 #EXTINF:-1 tvg-logo="https://i.ibb.co/YFVK1ZRX/In-Shot-20260203-131454759.png" group-title="EVENTOS ( Pay Per View ) ", EVENTOS TICKET 1 (Señal Lite)
-http://hplaycl.vip:8080/sergioleandro561/3KXzCHgWD74p/259686
+http://hplaycl.vip:8080/sergioleandro561/anQWtkLVBq/498939
 #EXTINF:-1 tvg-logo="https://i.ibb.co/Zp6N2cfs/In-Shot-20260203-131459472.png" group-title="EVENTOS ( Pay Per View ) ", EVENTOS TICKET 2 (Señal Lite)
-http://hplaycl.vip:8080/sergioleandro561/3KXzCHgWD74p/259689
+http://hplaycl.vip:8080/sergioleandro561/anQWtkLVBq/498942
 #EXTINF:-1 tvg-logo="https://i.ibb.co/bRsxx5Ws/In-Shot-20260213-225859914.png" group-title="EVENTOS ( Pay Per View ) ", EVENTOS TICKET 3 (Señal Lite)
-http://hplaycl.vip:8080/sergioleandro561/3KXzCHgWD74p/259692
+http://hplaycl.vip:8080/sergioleandro561/anQWtkLVBq/498945
 
 
 
@@ -64,15 +62,14 @@ http://hplaycl.vip:8080/sergioleandro561/3KXzCHgWD74p/259692
 http://tvlite.xyz:8080/sergioleandro561/3KXzCHgWD74p/137372
 #EXTINF:-1 tvg-id="" tvg-name="TV LITE SPORT FULLHD" tvg-logo="https://i.ibb.co/7Lbfbbn/unnamed.jpg" group-title="CANALES EXCLUSIVOS",TV LITE SPORT FULLHD 
 http://tvlite.xyz:8080/sergioleandro561/3KXzCHgWD74p/259698
-#EXTINF:-1 tvg-id="" tvg-name="TV LITE SPORT SD" tvg-logo="https://i.ibb.co/7Lbfbbn/unnamed.jpg" group-title="CANALES EXCLUSIVOS",TV LITE SPORT SD
+#EXTINF:-1 tvg-id="" tvg-name="TV LITE SPORT FULLHD" tvg-logo="https://i.ibb.co/7Lbfbbn/unnamed.jpg" group-title="CANALES EXCLUSIVOS",TV LITE SPORT
+http://tvlite.xyz:8080/sergioleandro561/anQWtkLVBq/498933
 #EXTINF:-1 tvg-id="" tvg-name="TVLITE PPV 1" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/b8/PS_PPV_1.svg/revision/latest/scale-to-width-down/200?cb=20250118001249" group-title="CANALES EXCLUSIVOS",TVLITE PPV 1
-http://tvlite.xyz:8080/sergioleandro561/3KXzCHgWD74p/137369
+http://tvlite.xyz:8080/sergioleandro561/anQWtkLVBq/498972
 #EXTINF:-1 tvg-id="" tvg-name="TVLITE PPV 2" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/34/PS_PPV_2.svg/revision/latest/scale-to-width-down/200?cb=20250118001742" group-title="CANALES EXCLUSIVOS",TVLITE PPV 2
-http://tvlite.xyz:8080/sergioleandro561/3KXzCHgWD74p/137370
+http://tvlite.xyz:8080/sergioleandro561/anQWtkLVBq/498975
 #EXTINF:-1 tvg-id="" tvg-name="TVLITE PPV 3" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a7/Prima_Sport_PPV_3.svg/revision/latest/scale-to-width-down/1000?cb=20250118001004" group-title="CANALES EXCLUSIVOS",TVLITE PPV 3
-http://tvlite.xyz:8080/sergioleandro561/3KXzCHgWD74p/137371
-
-
+http://tvlite.xyz:8080/sergioleandro561/anQWtkLVBq/498978
 
 
 
@@ -147,22 +144,55 @@ http://181.119.215.61:8000/play/a0i2/index.m3u8
 #EXTINF:0 group-title="UNIVERSAL",UNIVERSAL REALITY HD
 http://181.119.215.61:8000/play/a0i3/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/YFVK1ZRX/In-Shot-20260203-131454759.png" group-title="PPV EVENTOS ( Pay Per View ) ", EVENTOS TICKET 1 (Señal Lite)
-http://tvlite.xyz:8080/sergioleandro561/3KXzCHgWD74p/128746
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Zp6N2cfs/In-Shot-20260203-131459472.png" group-title="PPV EVENTOS ( Pay Per View ) ", EVENTOS TICKET 2 (Señal Lite)
-http://tvlite.xyz:8080/sergioleandro561/3KXzCHgWD74p/147705
-#EXTINF:-1 tvg-logo="https://i.ibb.co/bRsxx5Ws/In-Shot-20260213-225859914.png" group-title="PPV EVENTOS ( Pay Per View ) ", EVENTOS TICKET 3 (Señal Lite)
-http://tvlite.xyz:8080/sergioleandro561/3KXzCHgWD74p/239067
+#EXTINF:0 group-title="Deportes",DSPORTS HD
+http://190.234.242.218:9000/play/a09d/index.m3u8
+#EXTINF:0 group-title="Deportes",DSPORTS+ HD
+http://190.234.242.218:9000/play/a09g/index.m3u8
+#EXTINF:0 group-title="Deportes",DSPORTS2 HD
+http://190.234.242.218:9000/play/a09f/index.m3u8
+http://190.234.242.218:9000/play/a0j7/index.m3u8
+#EXTINF:0 group-title="Deportes",ESPN 2 HD
+http://190.234.242.218:9000/play/a0jl/index.m3u8
+#EXTINF:0 group-title="Deportes",ESPN 3 HD
+http://190.234.242.218:9000/play/a0fq/index.m3u8
+#EXTINF:0 group-title="Deportes",ESPN 4 HD
+http://190.234.242.218:9000/play/a0gv/index.m3u8
+#EXTINF:0 group-title="Deportes",ESPN 5 HD
+http://190.234.242.218:9000/play/a0fh/index.m3u8
+#EXTINF:0 group-title="Deportes",ESPN 6 HD
+http://190.234.242.218:9000/play/a0fb/index.m3u8
+#EXTINF:0 group-title="Deportes",ESPN 7 HD
+http://190.234.242.218:9000/play/a0go/index.m3u8
+#EXTINF:0 group-title="Deportes",ESPN HD
+http://190.234.242.218:9000/play/a0ji/index.m3u8
+#EXTINF:0 group-title="Deportes",ESPN Premium HD
+http://190.234.242.218:9000/play/a0kp/index.m3u8
+#EXTINF:0 group-title="Deportes",Golf Channel HD
+http://190.234.242.218:9000/play/a0hu/index.m3u8
+#EXTINF:0 group-title="Deportes",TNT Sports Premiun HD
+http://190.234.242.218:9000/play/a0lu/index.m3u8
+#EXTINF:0 group-title="Deportes",Claro Sports 1 HD
+http://190.234.242.218:9000/play/a0j6/index.m3u8
+#EXTINF:0 group-title="Deportes",Claro Sports 2 HD
+#EXTINF:0 group-title="Deportes",ESPN 2 HD
+http://190.60.44.98:9000/play/a0x6/index.m3u8
+#EXTINF:0 group-title="Deportes",ESPN 3 HD
+http://190.60.44.98:9000/play/a0vy/index.m3u8
+#EXTINF:0 group-title="Deportes",ESPN 4 HD
+http://190.60.44.98:9000/play/a0y3/index.m3u8
+#EXTINF:0 group-title="Deportes",ESPN 5 HD
+http://190.60.44.98:9000/play/a0vm/index.m3u8
+#EXTINF:0 group-title="Deportes",ESPN 6 HD
+http://190.60.44.98:9000/play/a0vf/index.m3u8
+#EXTINF:0 group-title="Deportes",ESPN 7 HD
+http://190.60.44.98:9000/play/a0xw/index.m3u8
+#EXTINF:0 group-title="Deportes",ESPN COL HD
+http://190.60.44.98:9000/play/a00i/index.m3u8
+#EXTINF:0 group-title="Deportes",ESPN HD
+http://190.60.44.98:9000/play/a0xe/index.m3u8
+#EXTINF:0 group-title="Deportes",ESPN Premium HD
+http://190.60.44.98:9000/play/a0xi/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Zp6N2cfs/In-Shot-20260203-131459472.png" group-title="PPV EVENTOS ( Pay Per View ) ", EVENTOS TICKET 2
-http://tvlite.xyz:8080/sergioleandro561/3KXzCHgWD74p/128746
-#EXTINF:-1 tvg-logo="https://i.ibb.co/bRsxx5Ws/In-Shot-20260213-225859914.png" group-title="PPV EVENTOS ( Pay Per View ) ", EVENTOS TICKET 3
-http://tvlite.xyz:8080/sergioleandro561/3KXzCHgWD74p/147705
-
-#EXTINF:-1 group-title="PPV EVENTOS ( Pay Per View ) ",Eventos 1 HD (ar)
-http://200.123.40.1:8000/play/a04m/index.m3u8
-#EXTINF:-1 group-title="PPV EVENTOS ( Pay Per View ) ",Eventos 2 HD (ar)
-http://200.123.40.1:8000/play/a04n/index.m3u8
 
 #EXTINF:-1 group-title="-",4 FOX SPORT
 http://190.61.101.11:7050/play/a08t/index.m3u8
@@ -835,6 +865,24 @@ http://190.60.42.86:8000/play/a011/index.m3u8
 http://190.60.42.86:8000/play/a03b/index.m3u8
 #EXTINF:0 group-title="Movies",GOLDEN HD
 http://190.60.42.86:8000/play/a00u/index.m3u8
+
+#EXTINF:0 group-title="HBO",HBO Family HD
+http://190.234.242.218:9000/play/a0ge/index.m3u8
+#EXTINF:0 group-title="HBO",HBO HD
+http://190.234.242.218:9000/play/a0fn/index.m3u8
+#EXTINF:0 group-title="HBO",HBO Mundi
+http://190.234.242.218:9000/play/a0ej/index.m3u8
+#EXTINF:0 group-title="HBO",HBO POP HD
+http://190.234.242.218:9000/play/a0k4/index.m3u8
+#EXTINF:0 group-title="HBO",HBO Plus HD
+http://190.234.242.218:9000/play/a0hz/index.m3u8
+#EXTINF:0 group-title="HBO",HBO Signature
+http://190.234.242.218:9000/play/a0ei/index.m3u8
+#EXTINF:0 group-title="HBO",HBO Xtreme HD
+http://190.234.242.218:9000/play/a0gf/index.m3u8
+#EXTINF:0 group-title="HBO",HBO2 HD
+http://190.234.242.218:9000/play/a0hy/index.m3u8
+
 
 #EXTINF:11 group-title="DEPORTES",ESPN Premium
 https://93.domhsd.com/espnpremium/tracks-v1a1/mono.m3u8?ip=149.102.224.57&token=d272ab544a173a100d74501d8cc94dddb85a3ebb-ef-1791692419-1791638419
