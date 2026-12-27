@@ -2,7 +2,8 @@
  
 
 #EXTINF:-1 type="stream" channelId="1333" logo="https://logos-download.com/wp-content/uploads/2016/09/Red_Bull_TV_logo.png" group-title="CANALES 24/7", Red Bull TV (UHD)
-https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_3360.m3u8
+https://freqsyndlin.redbull.com/957/rbtv/hls/master/playlist_1920x1080.m3u8
+
 #EXTINF:-1 tvg-logo="https://www.radiocanal.com.ar/imagenes/estructura/canal4.png" group-title="CANALES 24/7", CANAL 4 SAN FRANCISCO CORDOBA
 http://204.199.3.2/.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-logo="https://imgur.com/cfHRiEG.png" group-title="CANALES 24/7", Whoa! That Was Wild! - Xiaomi TV+ (EUA) 
